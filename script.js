@@ -58,6 +58,26 @@ function mostrarSolicitudRecoleccion() {
     cargarRecicladoresEnSelect();
 }
 
+async function crearSolicitud(solicitud){
+
+    console.log("ingresa a la funcion de crear: ", solicitud)
+    const API_URL = "http://localhost:3000/api/solicitudes"; // Cambiar a la URL real del backend
+
+     const response = await fetch(API_URL, {
+                method:   'POST',
+                headers: {
+                    "Content-Type": "application/json",
+                },
+                body: JSON.stringify(solicitud),
+            });
+
+            const result = await response.json();
+
+            console.log("respuesta recibida del api: ", result)
+            alert('¡Solicitud enviada! Un reciclador será notificado.', result.message);
+    
+}
+
 function mostrarConfirmacion() {
     ocultarTodasPantallas();
     document.getElementById('pantalla-confirmacion').classList.remove('oculto');
@@ -277,21 +297,10 @@ function solicitarRecogida() {
 
     //llamar el api de creación de solicitudes
 
-    const API_URL = "http://localhost:3000/api/solicitudes"; // Cambiar a la URL real del backend
-
-     const response = fetch(API_URL, {
-                method:   'POST',
-                headers: {
-                    "Content-Type": "application/json",
-                },
-                body: JSON.stringify(solicitud),
-            });
-
-            const result = response.json();
-            alert('¡Solicitud enviada! Un reciclador será notificado.', result.message);
+    console.log("inicio de la solicitud", solicitud)
+    crearSolicitud(solicitud);
 
 
-    alert('¡Solicitud enviada! Un reciclador será notificado.');
     mostrarConfirmacion();
 }
 
