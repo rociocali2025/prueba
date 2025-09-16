@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Recylin - Recicla con Conciencia</title>
+    <link rel="stylesheet" href="./styles.css">
+</head>
+<body>
+    <!-- ================================================== -->
+    <!-- PANTALLA DE INICIO -->
+    <!-- ================================================== -->
+    <div class="pantalla" id="pantalla-inicio">
+        <div class="header">
+            <h1>♻️ Recylin</h1>
+            <p>Conectando recicladores y comunidades</p>
+        </div>
+
+        <h1>Tu pequeño gesto, el futuro del planeta.</h1>
+        
+        <div class="contenedor-circle">
+            <div class="circulo" id="plastico">🧴</div>
+            <div class="circulo" id="papel">📦</div>
+            <div class="circulo" id="vidrio">🫙</div>
+            <div class="circulo" id="metal">🥫</div>
+        </div>
+        
+        <button class="btn-verde" id="btnUsuario">Soy Usuario</button>
+        <button class="btn-verde" id="btnReciclador">Soy Reciclador</button>
+
+        <p class="texto-seguro">
+            ¿Ya tienes cuenta? 
+            <a href="#" id="linkLoginUsuario">Inicia sesión como usuario</a> o 
+            <a href="#" id="linkLoginReciclador">como reciclador</a>
+        </p>
+    </div>
+
+    <!-- ================================================== -->
+    <!-- PANTALLA DE REGISTRO USUARIO VIVIENDA -->
+    <!-- ================================================== -->
+    <div class="pantalla oculto" id="pantalla-registro-usuario">
+        <h2>¡Regístrate como Usuario!</h2>
+        <p>Crea tu cuenta para programar recolecciones a domicilio.</p>
+        
+        <form>
+            <label>👤 Nombre completo</label>
+            <input type="text" id="nombreUsuarioRegistro" placeholder="Ej: Ana Pérez" required>
+            
+            <label>📞 Número de teléfono</label>
+            <input type="tel" id="telefonoUsuarioRegistro" placeholder="Ej: 310 987 6543" required>
+            
+            <label>🏠 Dirección completa</label>
+            <input type="text" id="direccionUsuarioRegistro" placeholder="Ej: Calle 123 #45-67" required>
+
+            <label>📍 Zona/Barrio donde vives</label>
+            <select id="zonaUsuarioRegistro" required>
+                <option value="">-- Elige tu zona --</option>
+                <option value="norte">Zona Norte</option>
+                <option value="sur">Zona Sur</option>
+                <option value="este">Zona Este</option>
+                <option value="oeste">Zona Oeste</option>
+                <option value="centro">Centro</option>
+            </select>
+            
+            <label>🔒 Contraseña</label>
+            <input type="password" id="passwordUsuarioRegistro" placeholder="Crea una contraseña segura" required>
+            
+            <button type="button" id="btnRegistrarUsuario">Crear mi cuenta</button>
+        </form>
+        
+        <p class="texto-seguro">
+            ¿Ya tienes cuenta? <a href="#" id="linkLoginDesdeRegistroUsuario">Inicia sesión aquí</a>
+        </p>
+        <button class="btn-verde" id="btnVolverInicio1">Volver al Inicio</button>
+    </div>
+
+    <!-- ================================================== -->
+    <!-- PANTALLA DE LOGIN USUARIO VIVIENDA -->
+    <!-- ================================================== -->
+    <div class="pantalla oculto" id="pantalla-login-usuario">
+        <h2>Iniciar Sesión - Usuario</h2>
+        
+        <form>
+            <label>📞 Teléfono</label>
+            <input type="tel" id="telefonoUsuarioLogin" placeholder="Tu número de teléfono" required>
+            
+            <label>🔒 Contraseña</label>
+            <input type="password" id="passwordUsuarioLogin" placeholder="Tu contraseña" required>
+            
+            <button type="button" id="btnLoginUsuario">Ingresar</button>
+        </form>
+        
+        <p class="texto-seguro">
+            ¿No tienes cuenta? <a href="#" id="linkRegistroDesdeLoginUsuario">Regístrate aquí</a>
+        </p>
+        <button class="btn-verde" id="btnVolverInicio2">Volver al Inicio</button>
+    </div>
+
+    <!-- ================================================== -->
+    <!-- PANTALLA DE REGISTRO RECICLADOR -->
+    <!-- ================================================== -->
+    <div class="pantalla oculto" id="pantalla-registro-reciclador">
+        <h2>¡Regístrate como Reciclador!</h2>
+        <p>Crea tu cuenta para recibir solicitudes de recolección en tu zona.</p>
+        
+        <form>
+            <label>👤 Nombre completo</label>
+            <input type="text" id="nombreRecicladorRegistro" placeholder="Ej: Carlos Rodríguez" required>
+            
+            <label>📞 Número de teléfono</label>
+            <input type="tel" id="telefonoRecicladorRegistro" placeholder="Ej: 300 123 4567" required>
+            
+            <label>📍 Zona de trabajo</label>
+            <select id="zonaRecicladorRegistro" required>
+                <option value="">-- Elige tu zona --</option>
+                <option value="norte">Zona Norte</option>
+                <option value="sur">Zona Sur</option>
+                <option value="este">Zona Este</option>
+                <option value="oeste">Zona Oeste</option>
+                <option value="centro">Centro</option>
+            </select>
+            
+            <label>🔒 Contraseña</label>
+            <input type="password" id="passwordRecicladorRegistro" placeholder="Crea una contraseña segura" required>
+            
+            <button type="button" id="btnRegistrarReciclador">Crear mi cuenta</button>
+        </form>
+        
+        <p class="texto-seguro">
+            ¿Ya tienes cuenta? <a href="#" id="linkLoginDesdeRegistroReciclador">Inicia sesión aquí</a>
+        </p>
+        <button class="btn-verde" id="btnVolverInicio3">Volver al Inicio</button>
+    </div>
+
+    <!-- ================================================== -->
+    <!-- PANTALLA DE LOGIN RECICLADOR -->
+    <!-- ================================================== -->
+    <div class="pantalla oculto" id="pantalla-login-reciclador">
+        <h2>Iniciar Sesión - Reciclador</h2>
+        
+        <div class="nota-aclaratoria">
+            <p>Esta área es solo para recicladores con credenciales autorizadas.</p>
+        </div>
+
+        <form>
+            <label>📞 Teléfono</label>
+            <input type="tel" id="telefonoRecicladorLogin" placeholder="Tu número de teléfono" required>
+            
+            <label>🔒 Contraseña</label>
+            <input type="password" id="passwordRecicladorLogin" placeholder="Tu contraseña" required>
+            
+            <button type="button" id="btnLoginReciclador">Ingresar</button>
+        </form>
+        
+        <p class="texto-seguro">
+            ¿No tienes cuenta? <a href="#" id="linkRegistroDesdeLoginReciclador">Regístrate aquí</a>
+        </p>
+        <button class="btn-verde" id="btnVolverInicio4">Volver al Inicio</button>
+    </div>
+
+    <!-- ================================================== -->
+    <!-- PANTALLA DE SOLICITUD RECOGIDA -->
+    <!-- ================================================== -->
+    <div class="pantalla oculto" id="pantalla-registro">
+        <h2>¡Programa tu recolección!</h2>
+        <p>Llena tus datos para que un reciclador pase por tu material:</p>
+        <form>
+            <input type="text" id="nombreSolicitud" placeholder="Tu nombre" required>
+            <input type="text" id="direccionSolicitud" placeholder="Tu dirección completa" required>
+            <input type="tel" id="telefonoSolicitud" placeholder="Tu número de teléfono" required>
+            
+            <label>📍 Zona/Barrio</label>
+            <select id="zonaSolicitud" required>
+                <option value="">-- Elige tu zona --</option>
+                <option value="norte">Zona Norte</option>
+                <option value="sur">Zona Sur</option>
+                <option value="este">Zona Este</option>
+                <option value="oeste">Zona Oeste</option>
+                <option value="centro">Centro</option>
+            </select>
+            
+            <label>¿Qué día puedes dejar el reciclaje listo?</label>
+            <input type="date" id="fechaSolicitud" required>
+            
+            <label for="recicladorSolicitud">Selecciona el reciclador que prefieres:</label>
+            <select id="recicladorSolicitud" required>
+                <option value="">-- Cargando recicladores... --</option>
+                <!-- Los recicladores se cargarán automáticamente -->
+            </select>
+            
+            <button type="button" id="btnSolicitarRecogida">Solicitar recogida</button>
+        </form>
+        <button class="btn-verde" id="btnVolverInicio5">Volver al Inicio</button>
+    </div>
+
+    <!-- ================================================== -->
+    <!-- PANTALLA DE CONFIRMACIÓN -->
+    <!-- ================================================== -->
+    <div class="pantalla oculto" id="pantalla-confirmacion">
+        <h2>¡Gracias por reciclar!</h2>
+        <p>Un reciclador ha sido notificado y pasará por tu material.</p>
+        <div class="imagen-recolector">🛒🎵</div>
+        <p class="frase-sensibilizadora">Cada acción cuenta. ¡Tú marcas la diferencia!</p>
+        <button id="btnSonido">🎵 Escuchar notificación</button>
+        <button class="btn-verde" id="btnVolverInicio6">Volver al Inicio</button>
+    </div>
+
+    <!-- ✅ SCRIPT AL FINAL - BIEN UBICADO -->
+    <script src="./script.js"></script>
+</body>
+</html>

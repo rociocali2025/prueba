@@ -1,0 +1,24 @@
+{
+  "name": "backend_recylin",
+  "version": "1.0.0",
+  "description": "Backend para el proyecto Recylin",
+  "main": "app.js",
+  "scripts": {
+    "start": "node app.js",
+    "dev": "nodemon app.js"
+  },
+  "keywords": [
+    "recycling",
+    "environment",
+    "nodejs"
+  ],
+  "author": "Tu nombre",
+  "license": "MIT",
+  "dependencies": {
+    "bcrypt": "^6.0.0",
+    "cors": "^2.8.5",
+    "express": "^5.1.0",
+    "mysql": "^2.18.1",
+    "mysql2": "^3.14.5"
+  }
+}
